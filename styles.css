@@ -1,0 +1,108 @@
+body{
+    background-color:black;
+   
+}
+#titleHeader{
+    color: white;
+
+}
+a{
+    text-decoration: nome;
+    color:red;
+}
+
+.headerContainer{
+    background-color:red ;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.buttonContainer{
+    display: flex;
+    justify-self: flex-start;
+    align-self: center;
+    margin-left: 800px;
+}
+
+.contentContainer{
+    background-color: red;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/*ID DE COMPONENTES*/
+
+buttonHome{
+    background-color: red;
+    border-color: red;
+    front-family: Ariel, Helvetica, sans-serif;
+    front-size: 15px;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+.irmas{
+    height: 30rem;
+    
+}
+.box{
+    display: flex;
+    align-items: center;
+    width: 60%;
+    justify-content: center;
+  background-color: black;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  
+}
+.box img{
+   
+    width: 200px;
+    height: 200px;
+    margin: 10px;
+    border-radius: 10px;
+   border: 2px solid red ;
+    transition: transform 0.3s ease;
+    
+}
+
+.row img:hover{
+    transform: scale(1.05);
+}
+.sobre{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+}
+.apresentacao{
+    width: 70%;
+    background-color: red;
+    font-size: 2rem;
+}
+.containersobre{
+  display: flex; 
+  gap: 2rem;
+  align-items: center;
+   
+}
+.perfil{
+    width: 9rem;
+    height: 9rem;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.contato{
+    color:white;
+}
+.footer{
+    color: white;
+}
